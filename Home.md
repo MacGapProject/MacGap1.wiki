@@ -1,3 +1,4 @@
 Welcome to the macgap wiki!
 
-[Roadmap](Roadmap)
+[Roadmap](https://github.com/maccman/macgap/wiki/Roadmap)
+
