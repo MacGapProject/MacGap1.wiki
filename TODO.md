@@ -1,1 +1,0 @@
-Javascript hooks into file access, menu bar content, cross-domain requests, camera and microphone.
