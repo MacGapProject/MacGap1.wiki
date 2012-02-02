@@ -1,10 +1,10 @@
 Below is a rough roadmap of features that may be added to MacGap:
 
 ## Version 0.4
-1. Specifying WebKit preferences (e.g. enable WebGL) via a .plist file 
+1. DONE: enable webgl. Enable developer tools via env variable.
 2. cross-domain requests
-3. [FileReader support](https://github.com/maccman/macgap/issues/22)
-4. Javascript hooks into file access
+3. SEMI DONE: [FileReader support](https://github.com/maccman/macgap/issues/22)
+4. PULL REQUEST: Javascript hooks into file access
 
 ## Version 0.5
 1. menu bar content
