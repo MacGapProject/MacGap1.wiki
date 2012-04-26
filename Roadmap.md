@@ -23,4 +23,4 @@ Below is a rough roadmap of features that may be added to MacGap:
 The following are out of the scope of the current project, but may be useful to MacGap developers.
 
 1. A WinGap that uses WebKit - run your MacGap html app in windows via WinGap!
-2. A Mac OS X CSS theme - bootstrap varient?
+2. A Mac OS X CSS theme - bootstrap variant?
