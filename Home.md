@@ -24,6 +24,6 @@ The project exposes a JavaScript API for OS X integration, such as displaying na
 MacGap was forked/ported from Phonegap-mac. It's under the same license (MIT).
 
 
-## Do you have Objective-C skills
+## Do you have Objective-C skills?
 
 Got some Objective-C skills? [Help us improve MacGap](https://github.com/maccman/macgap/wiki/Help-us-improve-MacGap)
