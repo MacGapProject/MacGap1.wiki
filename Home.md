@@ -9,19 +9,7 @@ The project exposes a JavaScript API for OS X integration, such as displaying na
 
 ## For JavaScript developers.
 
-### API reference and how-to's
-* [App]()
-* [Clipboard]()
-* [Window]()
-* [Path]()
-* [Dock]()
-* [Sound]()
-* [Growl]()
-* [Notice Dialog]()
-* [Fonts]()
-* [Events]()
-* [Menus]()
-* [User Defaults]()
+[API reference and how-to's]
 
 [Roadmap](https://github.com/maccman/macgap/wiki/Roadmap)
 
