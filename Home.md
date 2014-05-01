@@ -9,28 +9,21 @@ The project exposes a JavaScript API for OS X integration, such as displaying na
 
 ## For JavaScript developers.
 
-[API reference and how-to's](https://github.com/maccman/macgap/wiki/API-Reference)
+* [API reference and how-to's](https://github.com/maccman/macgap/wiki/API-Reference)
 
-[Roadmap](https://github.com/maccman/macgap/wiki/Roadmap)
+* [Switching on Developer Tools](https://github.com/maccman/macgap/wiki/Switching-on-Developer-Tools)
 
-## [Offline Patterns](https://github.com/maccman/macgap/wiki/Offline-Patterns)
+* [Roadmap](https://github.com/maccman/macgap/wiki/Roadmap)
+
+* [Offline Patterns](https://github.com/maccman/macgap/wiki/Offline-Patterns)
+
+* [Custom Build](https://github.com/maccman/macgap/wiki/Custom-Build)
 
 ### Attributes
 
 MacGap was forked/ported from Phonegap-mac. It's under the same license (MIT).
 
-### Custom Build
-
-To build, make sure you have installed the latest Mac OSX Core Library. Download at [http://developer.apple.com/](http://developer.apple.com/).
-
-Just clone the repository and build in Xcode. The file `public/index.html` is loaded on startup.
-
-### Switching on Developer Tools
-
-You can switch them on by running the following on the command line. After this you should be able to right-click the window, as in Safari.
-
-`settings write com.MacGap developer 1`
 
 ## Do you have Objective-C skills
 
-Got some Objective-C skills? [Help us improve MacGap]()
+Got some Objective-C skills? [Help us improve MacGap](https://github.com/maccman/macgap/wiki/Help-us-improve-MacGap)
