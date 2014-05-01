@@ -9,7 +9,7 @@ The project exposes a JavaScript API for OS X integration, such as displaying na
 
 ## For JavaScript developers.
 
-[API reference and how-to's]
+[API reference and how-to's]()
 
 [Roadmap](https://github.com/maccman/macgap/wiki/Roadmap)
 
