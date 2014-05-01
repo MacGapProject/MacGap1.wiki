@@ -1,6 +1,6 @@
 MacGap exposes an object called `macgap` inside JavaScript. You can use it to alter the Dock icon and display Growl notifications, amongst other things. The API is documented below:
 
-App:
+## App:
 
     // Quit application
     macgap.app.terminate();
@@ -35,7 +35,7 @@ App:
     }, 1000);
 
 	
-Clipboard:
+## Clipboard:
 
     // copy text to clipboard
     macgap.clipboard.copy('this text will be copied to the clipboard');
@@ -43,7 +43,7 @@ Clipboard:
     // returns the contents of the clipboard
     var clipboardContents = macgap.clipboard.paste();
 
-Window:
+## Window:
 
     // Open a new window
     macgap.window.open({url:"public/index2.html", width: 400, height: 300});
@@ -70,7 +70,7 @@ Window:
     // Return true if the window is currently maximized and false if it is not
     var isWindowMaximized = macgap.window.isMaximized();
 
-Path:
+## Path:
 
     // Path to application
     macgap.path.application;
@@ -90,12 +90,12 @@ Path:
     // Path to the App's temp directory.
     macgap.path.temp;
 
-Dock:
+## Dock:
 
     // Set the Dock's badge
     macgap.dock.badge = "10";
 
-Sound:
+## Sound:
 
     // Play a sound
     macgap.sound.play("./my/sound.mp3")
@@ -103,7 +103,7 @@ Sound:
     // Play a system sound
     macgap.sound.playSystem("funk");
 
-Growl:
+## Growl:
 
     // Send a Growl notification
     macgap.growl.notify({
@@ -111,7 +111,7 @@ Growl:
       content: "New Message!"
     });
 
-Notice:
+## Notice:
 
     // Send a Native User notification
     macgap.notice.notify({
@@ -119,7 +119,7 @@ Notice:
       content: "New Message!"
     });
     
-Fonts:
+## Fonts:
 
     // Return an array of installed font names
     macgap.fonts.availableFonts();
@@ -130,7 +130,7 @@ Fonts:
 	// Return the fonts in the given font family.
     macgap.fonts.availableMembersOfFontFamily('Helvetica');
 
-Events:
+## Events:
 
     // Mac OS X on wake event.
     document.addEventListener('wake', function(){console.log('Wake!!')}, true);
@@ -145,7 +145,7 @@ Events:
         var bundleURL = e.data.bundleURL;
     }, true);
     
-Menus:
+## Menus:
 
     // Add a menu item.
     macgap.menu.getItem("File").submenu().addItem("Foo", "cmd+opt+g", function() { alert("Foo!"); })
@@ -174,7 +174,7 @@ Menus:
 	// Add a new submenu for a menu item.
 	macgap.menu.getItem("File").submenu().getItem('Foo').addSubmenu().addItem("Foofoo", "cmd+opt+h", function() { alert("Foofoo!"); })
 
-User Defaults:
+## User Defaults:
 
     // Get an array of all user defaults keys. The value of each may be retrieved using one of the four getter functions described below.
 	macgap.userDefaults.getUserDefaultsKeys();
