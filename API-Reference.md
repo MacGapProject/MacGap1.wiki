@@ -1,4 +1,4 @@
-MacGap exposes an object called `macgap` inside JavaScript. You can use it to alter the Dock icon and display Growl notifications, amongst other things. The API is documented below:
+MacGap exposes an object called `macgap` inside JavaScript. The methods exposed by this API are documented below:
 
 ## App:
 
@@ -101,7 +101,12 @@ MacGap exposes an object called `macgap` inside JavaScript. You can use it to al
     macgap.sound.play("./my/sound.mp3")
 
     // Play a system sound
-    macgap.sound.playSystem("funk");
+    macgap.sound.playSystem("Funk");
+
+    // Optionally, supply a callback to run when the sound finishes playing.
+    macgap.sound.playSystem("Funk", function(){
+        alert('Sound finished playing');
+    });
 
 ## Growl:
 
