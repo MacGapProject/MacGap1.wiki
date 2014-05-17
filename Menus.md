@@ -13,7 +13,7 @@ This method now allows for adding root level menu items as well as specifying th
 
 The index parameter is optional for both root level and submenus. Excluding it will add the menu item to the end of the menu.
 
-Menu item keyboard shortcuts can include any of the following modifiers: caps, shift, cmd, ctrl, opt, alt
+Menu item keyboard shortcuts can include any of the following modifiers: `caps`, `shift`, `cmd`, `ctrl`, `opt`, `alt`
 
 ### addSeparator()
 Add a menu item separator.
