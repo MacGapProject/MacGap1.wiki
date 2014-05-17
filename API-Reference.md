@@ -2,13 +2,7 @@ MacGap exposes an object called `macgap` inside JavaScript. The methods exposed 
 
 [[App]] — application methods: quit, activate, hide, unhide, beep, bounce, open('url'), launch, setCustomUserAgent, systemIdleTime
 
-## Clipboard:
-
-    // copy text to clipboard
-    macgap.clipboard.copy('this text will be copied to the clipboard');
-
-    // returns the contents of the clipboard
-    var clipboardContents = macgap.clipboard.paste();
+[[Clipboard]] — copy, paste
 
 ## Window:
 
