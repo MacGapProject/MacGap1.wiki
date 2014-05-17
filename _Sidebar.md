@@ -2,7 +2,7 @@
 
 ### [[API changelog]]
 
-[Home](https://github.com/maccman/macgap/wiki)
+[Wiki Home](https://github.com/maccman/macgap/wiki)
 
 [[JavaScript developer hints]]
 
