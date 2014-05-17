@@ -49,3 +49,22 @@ Change the key command for a menu item.
 Change the title of a menu item.
 
     macgap.menu.getItem("File").submenu().getItem("Foo").setTitle('Foonew');
+
+### removeMenu(ID)
+This is a convenience/shortcut method for .remove() when removing top level menus.
+
+    macgap.menu.removeMenu('File');
+
+
+### enable() 
+Enable a disabled menu menu item
+
+    macgap.menu.getItem('File').submenu().getItem('Save').enable();
+
+
+### disable()
+Disable a menu item
+
+    macgap.menu.getItem('File').submenu().getItem('Save').disable();
+
+
