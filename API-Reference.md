@@ -1,10 +1,11 @@
 MacGap exposes an object called `macgap` inside JavaScript. The methods exposed by this API are documented below:
 
-[[App]] — application methods: quit, activate, hide, unhide, beep, bounce, open('url'), launch, setCustomUserAgent, systemIdleTime
+-------- | --------
+[[App]] | application methods: quit, activate, hide, unhide, beep, bounce, open('url'), launch, setCustomUserAgent, systemIdleTime
 
-[[Clipboard]] — copy, paste
+[[Clipboard]] | copy, paste
 
-[[Window]] - open, resize, getX, getY, move, toggleFullscreen, maximize, minimize, isMaximized
+[[Window]] | open, resize, getX, getY, move, toggleFullscreen, maximize, minimize, isMaximized
 
 [[Path]] — application, resource, documents, library, home, temp
 
