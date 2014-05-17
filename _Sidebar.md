@@ -1,9 +1,9 @@
-[Home](https://github.com/maccman/macgap/wiki)
-
 ### [[API Reference]]
 
 ### [[API changelog]]
 
-[[Help us improve MacGap]]
+[Home](https://github.com/maccman/macgap/wiki)
 
 [[JavaScript developer hints]]
+
+[[Help us improve MacGap]]
