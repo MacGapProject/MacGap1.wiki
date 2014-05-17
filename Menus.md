@@ -24,12 +24,15 @@ Add a menu item separator.
 Remove a menu item or an entire menu.
 
 Remove the file menu
+
     macgap.menu.getItem("File").remove();
 
 Remove the file menu's "foo" item
+
     macgap.menu.getItem("File").submenu().getItem("Foo").remove();
 
 Remove a menu item.
+
     macgap.menu.getItem("File").submenu().getItem("Close").remove();
 
 ### setCallback()
