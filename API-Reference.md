@@ -152,32 +152,54 @@ MacGap exposes an object called `macgap` inside JavaScript. The methods exposed 
     
 ## Menus:
 
-    // Add a menu item.
-    macgap.menu.getItem("File").submenu().addItem("Foo", "cmd+opt+g", function() { alert("Foo!"); })
-    
-    // Menu item keyboard commands can include any of the following modifiers: caps, shift, cmd, ctrl, opt, alt
+### addItem()
+This method now allows for adding root level menu items as well as specifying the menu position, with the additional 'index' argument. 
 
-    // Add a menu item separator.
-	macgap.menu.getItem("File").submenu().addSeparator();
+    //Syntax: addItem(Label, Shorcut Keys, Callback, Index);
+    //Add a root level menu
+    macgap.menu.addItem('Foo', 'cmd+g', function() { alert('yay'); }, 1);
 
-    // Remove a menu item or an entire menu.
-    macgap.menu.getItem("File").remove(); // Remove the file menu
-    macgap.menu.getItem("File").submenu().getItem("Foo").remove(); // Remove the file menu's "foo" item
+    //Add an item to existing menu
+     macgap.menu.getItem('File').submenu().addItem('Foo', 'cmd+g', function() { alert('yay'); }, 1);
 
-	// Remove a menu item.
-	macgap.menu.getItem("File").submenu().getItem("Close").remove();
-	
-	// Change the callback for a menu item.
-	macgap.menu.getItem("File").submenu().getItem("Foo").setCallback(function(){alert('Foo new');});
+    // Add a new submenu for a menu item.
+    macgap.menu.getItem("File").submenu().getItem('Foo').addSubmenu().addItem("Foofoo", "cmd+opt+h", function() { alert("Foofoo!"); })
 
-	// Change the key command for a menu item.
-	macgap.menu.getItem("File").submenu().getItem("Foo").setKey('cmd-opt-ctrl-g');
+The index parameter is optional for both root level and submenus. Excluding it will add the menu item to the end of the menu.
 
-	// Change the title of a menu item.
-	macgap.menu.getItem("File").submenu().getItem("Foo").setTitle('Foonew');
+Menu item keyboard shortcuts can include any of the following modifiers: caps, shift, cmd, ctrl, opt, alt
 
-	// Add a new submenu for a menu item.
-	macgap.menu.getItem("File").submenu().getItem('Foo').addSubmenu().addItem("Foofoo", "cmd+opt+h", function() { alert("Foofoo!"); })
+### addSeparator()
+Add a menu item separator.
+
+    macgap.menu.getItem("File").submenu().addSeparator();
+
+### remove()
+Remove a menu item or an entire menu.
+
+Remove the file menu
+    macgap.menu.getItem("File").remove();
+
+Remove the file menu's "foo" item
+    macgap.menu.getItem("File").submenu().getItem("Foo").remove();
+
+Remove a menu item.
+    macgap.menu.getItem("File").submenu().getItem("Close").remove();
+
+### setCallback()
+Change the callback for a menu item.
+
+    macgap.menu.getItem("File").submenu().getItem("Foo").setCallback(function(){alert('Foo new');});
+
+### setKey()
+Change the key command for a menu item.
+
+    macgap.menu.getItem("File").submenu().getItem("Foo").setKey('cmd-opt-ctrl-g');
+
+### setTitle()
+Change the title of a menu item.
+
+    macgap.menu.getItem("File").submenu().getItem("Foo").setTitle('Foonew');
 
 ## User Defaults:
 
