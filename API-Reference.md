@@ -1,5 +1,6 @@
 MacGap exposes an object called `macgap` inside JavaScript. The methods exposed by this API are documented below:
 
+MacGap object | description
 -------- | --------
 [[App]] | application methods: quit, activate, hide, unhide, beep, bounce, open('url'), launch, setCustomUserAgent, systemIdleTime
 
