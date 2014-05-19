@@ -15,6 +15,8 @@ The project exposes a JavaScript API for OS X integration, such as displaying na
 
 * [Roadmap](https://github.com/maccman/macgap/wiki/Roadmap)
 
+* [[MacGap 2 planning]]
+
 * [Offline Patterns](https://github.com/maccman/macgap/wiki/Offline-Patterns)
 
 * [Custom Build](https://github.com/maccman/macgap/wiki/Custom-Build)
