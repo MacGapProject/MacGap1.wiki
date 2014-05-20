@@ -13,3 +13,21 @@
 * some way of picking and choosing from the available commands, so that you **don't need to include features** if your app doesn't use them. This would be good for keeping app sizes small, as well as security.
 
 * if any web developers read this (lol) **a MacGap website** would be great! The more people find MacGap, the more will use it, and the stronger the project will become. Something analogous to http://nodeapp.org (i.e. a single-page website hosted by GitHub) would fill the requirement perfectly. Any volunteers to take this on?
+
+### API additions
+ * Menu
+     * Context Menus
+ * StatusBar 
+     * Statusbar menus
+     * Statusbar click events
+ * Window
+     * Title bar manipulation 
+ * Contacts/Addressbook
+ * Calendar/Reminders
+ * NSTask support 
+ * Native Obj-C -> JS bridge
+ * Plugin system
+ * Inter-window communication
+
+ 
+    
