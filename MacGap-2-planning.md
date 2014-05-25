@@ -15,7 +15,8 @@
      * Statusbar menus
      * Statusbar click events
  * Window
-     * Title bar manipulation 
+     * Title bar manipulation
+     * Graphite app appearance flag (see [here](https://github.com/maccman/macgap/issues/118#issuecomment-44121774))
  * Contacts/Addressbook
  * Calendar/Reminders
  * NSTask support 
