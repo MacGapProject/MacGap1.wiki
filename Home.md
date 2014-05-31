@@ -23,7 +23,9 @@ The project exposes a JavaScript API for OS X integration, such as displaying na
 
 ### Attributes
 
-MacGap was forked/ported from Phonegap-mac. It's under the same license (MIT).
+MacGap was originally conceived and developed in Jan 2012 by https://github.com/maccman
+
+It was forked/ported from Phonegap-mac and is under the same license (MIT).
 
 
 ## Do you have Objective-C skills?
