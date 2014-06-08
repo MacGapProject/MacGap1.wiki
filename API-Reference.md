@@ -14,3 +14,8 @@ Object | description
 [[Events]] | wake, sleep, appActivated
 [[Menus]] | addItem, addSeparator, remove, setCallback, setKey, setTitle
 [[User Defaults]] | getUserDefaultsKeys, getMyDefaults, setString, setInteger, setBool, setFloat, getString, getInteger, getBool, getFloat
+
+## How-to's
+
+* [[Add NSToolbar to MacGap application]]
+* [[Setup a WebViewJavascriptBridge]]
