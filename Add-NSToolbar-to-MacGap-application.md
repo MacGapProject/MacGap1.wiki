@@ -84,6 +84,8 @@ In Interface Builder, when binding the search field to the method, make sure you
 
 ![Binding from the utilities pane](https://s3.amazonaws.com/s3.roaringapps.com/macgap/wiki-image/nstoolbar-screenshot6.png)
 
+## That's it
+
 The final result is an application with a working toolbar that can barely be distinguished from a native app.
 
 ![MacGap application with toolbar](https://s3.amazonaws.com/s3.roaringapps.com/macgap/wiki-image/nstoolbar-screenshot7.png)
