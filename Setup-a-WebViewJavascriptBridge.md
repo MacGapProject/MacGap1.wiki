@@ -78,7 +78,7 @@ var Bridge = {
 		//the bridge.init function receives all messages sent from Obj-C
 		bridge.init(function(message, responseCallback) {
 						
-			console.log(‘Message from inside: ‘, message);	
+			console.log('Message from inside: ', message);	
 		});
 	},
 	
