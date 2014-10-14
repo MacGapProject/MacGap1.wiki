@@ -35,7 +35,7 @@ And add a new method to create the bridge.
 ```objective-c
 - (void) createBridge {
     self.bridge = [WebViewJavascriptBridge bridgeForWebView:webView handler:^(id data, WVJBResponseCallback responseCallback) {
-        NSLog(@“message from JS: %@", data);
+        NSLog(@"message from JS: %@", data);
         
 	//`data` will be any message sent via the bridge from javascript. 
 	//Do something with it…
@@ -100,7 +100,7 @@ Finally, back in the `ContentView.m` file, use the following to send data to the
 
 ```objective-c
 NSDictionary *sendData = @{
-    @"messageType": @“theButtonWasClicked",
+    @"messageType": @"theButtonWasClicked",
     @"messageData": @true
 };
     
